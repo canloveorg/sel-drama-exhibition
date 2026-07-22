@@ -194,6 +194,29 @@ body{font-family:var(--SS);color:var(--INK);background:var(--K);line-height:1.75
   to{opacity:1;transform:rotate(var(--rot)) scale(1) translateY(0);}}
 .gb-empty,.gb-loading{text-align:center;color:var(--IS);font-size:13.5px;padding:32px;grid-column:1/-1;}
 
+/* CTA */
+.cta{background:var(--GD);color:var(--KL);padding:78px 24px;position:relative;overflow:hidden;}
+.cta::before{content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse 70% 60% at 50% 30%,rgba(217,138,61,.14),transparent);}
+.cta-inner{position:relative;z-index:1;max-width:560px;margin:0 auto;text-align:center;}
+.cta-ky{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--AM);
+  font-weight:700;margin-bottom:18px;}
+.cta-inner h2{font-family:var(--SF);font-weight:900;font-size:clamp(21px,3.6vw,29px);
+  margin-bottom:16px;line-height:1.45;}
+.cta-inner p{font-size:14.5px;color:rgba(247,242,230,.72);line-height:1.9;margin-bottom:32px;}
+.cta-btn{display:inline-flex;align-items:center;gap:10px;
+  background:var(--AM);color:#241a0e;text-decoration:none;
+  font-family:var(--SS);font-weight:700;font-size:15px;letter-spacing:.02em;
+  padding:15px 38px;border-radius:999px;
+  box-shadow:0 6px 22px rgba(217,138,61,.3);
+  transition:transform .18s,box-shadow .18s,background .18s;}
+.cta-btn:hover{background:#e59a4e;transform:translateY(-2px);
+  box-shadow:0 10px 30px rgba(217,138,61,.42);}
+.cta-btn:active{transform:translateY(0);}
+.cta-arrow{transition:transform .18s;}
+.cta-btn:hover .cta-arrow{transform:translateX(4px);}
+.cta-note{margin-top:15px;font-size:11.5px;color:rgba(247,242,230,.4);}
+
 footer{text-align:center;padding:36px 24px 50px;color:var(--IS);font-size:12px;
   background:var(--K);border-top:1px solid var(--LN);}
 
@@ -301,6 +324,19 @@ footer{text-align:center;padding:36px 24px 50px;color:var(--IS);font-size:12px;
     </form>
     <div class="wall-lbl">留言牆</div>
     <div class="sticky-wall" id="sticky-wall"><div class="gb-loading">載入中⋯⋯</div></div>
+  </div>
+</section>
+
+<!-- CTA 報名 -->
+<section class="cta">
+  <div class="cta-inner rv">
+    <div class="cta-ky">Join Us</div>
+    <h2>如果你也想讓孩子有這樣一段旅程</h2>
+    <p>九月份的兒童戲劇團體即將開始招募。<br>這一次是二十一週的旅程，同樣的安全空間，等著下一群孩子走進來。</p>
+    <a class="cta-btn" href="https://www.surveycake.com/s/AvdVP" target="_blank" rel="noopener noreferrer">
+      我要報名 <span class="cta-arrow">→</span>
+    </a>
+    <div class="cta-note">將於新分頁開啟報名表單</div>
   </div>
 </section>
 
